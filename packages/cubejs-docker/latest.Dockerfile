@@ -28,6 +28,8 @@ ARG IMAGE_VERSION=unknown
 ENV CUBEJS_DOCKER_IMAGE_VERSION=$IMAGE_VERSION
 ENV CUBEJS_DOCKER_IMAGE_TAG=latest
 
+RUN npm update -g npm
+
 RUN DEBIAN_FRONTEND=noninteractive \
     && apt-get update \
     && apt-get install -y --no-install-recommends libssl3 python3.11 libpython3.11-dev \
