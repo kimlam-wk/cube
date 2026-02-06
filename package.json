@@ -71,7 +71,12 @@
     "lodash": "^4.17.0",
     "@types/node": "^20",
     "@types/ramda": "0.27.40",
-    "thrift": "0.20.0"
+    "thrift": "0.20.0",
+    "tar": "^7.5.7",
+    "fast-xml-parser": "^5.3.4",
+    "@octokit/request": "^8.4.1",
+    "@octokit/request-error": "^5.1.1",
+    "tmp": "^0.2.4"
   },
   "license": "MIT",
   "packageManager": "yarn@1.22.19"
